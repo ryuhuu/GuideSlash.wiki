@@ -1,1 +1,1 @@
-If it can work fully, take a minute to give me an emoji at https://discord.com/channels/1265657372563607574/1269645315078750238
+If it can work fully, take a minute to give me an emoji at [Seller - Ryuhuu] (<https://discord.com/channels/1265657372563607574/1269645315078750238>)
