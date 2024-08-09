@@ -5,4 +5,4 @@
 ## 1. Cara Pakai Slash SLA - Indonesia
 > https://github.com/ryuhuu/GuideSlash/wiki/Cara-Memakai-SLASH-SLA-%E2%80%90-Indonesia
 ## 2. How to Use Slash SLA - English
-> https://github.com/ryuhuu/SlashWuwaGuide/wiki/How-To-Use-SLASH-WuWa-%E2%80%90-English
+> https://github.com/ryuhuu/GuideSlash/wiki/How-To-Use-SLASH-SLA-%E2%80%90-English
