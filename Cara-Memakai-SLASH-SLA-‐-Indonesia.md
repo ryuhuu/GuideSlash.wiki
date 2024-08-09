@@ -53,11 +53,11 @@ Untuk mengecek HWID Device anda dan mengaitkan ke Kunci tadi
 
 ## Lalu Jalankan Injectornya
 > [!CAUTION]
-> Jangan lupa Run Always As Admin
+> # Jangan lupa Run Always As Admin
 > 
 > ![gambar](https://github.com/user-attachments/assets/8987fe8f-cf85-4eb8-a699-b3c008dd8449)
 >
-> Atau
+> # Atau
 >
 > ![gambar](https://github.com/user-attachments/assets/62f1bb38-8531-44eb-bbc0-4939220e357e)
 
