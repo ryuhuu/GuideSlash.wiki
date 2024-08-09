@@ -2,8 +2,8 @@
 
 > [!WARNING]
 > - Open Menu ??? - INSERT
-> - Sebelum menggunakannya lebih baik matikan semua antivirus dan Windows Security - [Cara Mematian Windows Security](<https://github.com/ryuhuu/SlashWuwaGuide/wiki/How-to-Turn-OFF-Windows-Security>)
-> - Jika ingin meggunakan Windows Security/ Antivirus silahkan exclusion folder terlebih dahulu - [Cara EXCLUSION Folder](<https://github.com/ryuhuu/SlashWuwaGuide/wiki/How-to-EXCLUSION-Folder>)
+> - Sebelum menggunakannya lebih baik matikan semua antivirus dan Windows Security - [Cara Mematian Windows Security](<https://github.com/ryuhuu/GuideSlash/wiki/How-to-Turn-OFF-Windows-Security>)
+> - Jika ingin meggunakan Windows Security/ Antivirus silahkan exclusion folder terlebih dahulu - [Cara EXCLUSION Folder](<https://github.com/ryuhuu/GuideSlash/wiki/How-to-EXCLUSION-Folder>)
 
 # Cara Pemakaian
 ## 1. Setelah mendapatkan Kunci/ membelinya, langsung pergi ke `claim-key`
