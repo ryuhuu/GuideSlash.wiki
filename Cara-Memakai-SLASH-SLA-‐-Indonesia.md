@@ -3,7 +3,7 @@
 > [!WARNING]
 > - Open Menu ??? - INSERT
 > - Sebelum menggunakannya lebih baik matikan semua antivirus dan Windows Security - [Cara Mematian Windows Security](<https://github.com/ryuhuu/SlashWuwaGuide/wiki/How-to-Turn-OFF-Windows-Security>)
-> - Jika ingin meggunakan Windows Security silahkan exclusion folder terlebih dahulu - [Cara EXCLUSION Folder](<https://github.com/ryuhuu/SlashWuwaGuide/wiki/How-to-EXCLUSION-Folder>)
+> - Jika ingin meggunakan Windows Security/ Antivirus silahkan exclusion folder terlebih dahulu - [Cara EXCLUSION Folder](<https://github.com/ryuhuu/SlashWuwaGuide/wiki/How-to-EXCLUSION-Folder>)
 
 # Cara Pemakaian
 ## 1. Setelah mendapatkan Kunci/ membelinya, langsung pergi ke `claim-key`
@@ -13,7 +13,7 @@ atau bisa klik link ini https://discord.com/channels/1265657372563607574/1265657
 
 ## 2. Lalu Claim key
 
-![gambar](https://github.com/user-attachments/assets/2bc9d0e2-7963-44b0-a6fc-f5f76f40f8ba)
+![gambar](https://github.com/user-attachments/assets/90d8a5cd-a998-44d8-b23d-25cdb9303ab8)
 
 ## 3. Masukkan kunci yg sudah saya berikan/ Sudah di beli
 ![gambar](https://github.com/user-attachments/assets/9a65342e-dfeb-4645-8ec8-29fdd3af09c8)
@@ -34,39 +34,43 @@ Untuk mengecek HWID Device anda dan mengaitkan ke Kunci tadi
 
 ![gambar](https://github.com/user-attachments/assets/fcbbbc67-c8cd-4426-b15d-d0de16d3c027)
 
-## 6. Lalu Kembali ke `claim-key` dan klik Register WuWa HWID
+## 6. Lalu Kembali ke `claim-key` dan klik Register HWID
 
-![gambar](https://github.com/user-attachments/assets/3fffb574-33a0-4b73-b456-355458a4e5e1)
+![gambar](https://github.com/user-attachments/assets/67f93bf2-7651-4d27-bc5e-1e26e59da3ed)
 
 ## 7. Klik Register
-![gambar](https://github.com/user-attachments/assets/071e20e0-9166-43e0-978a-e46c94893601)
+![gambar](https://github.com/user-attachments/assets/0887c9d2-c49d-44ac-b7e1-bfa1e71548e4)
 
 ## 8. Masukkan HWID yg sudah kalian COPY tadi, lalu Submit
-![gambar](https://github.com/user-attachments/assets/cce1ee7d-5b5d-4893-ae6c-2fa605c28836)
+![gambar](https://github.com/user-attachments/assets/74384d7c-a3e6-4174-a80a-9a2a27a5059b)
 
 > [!TIP]
 > ## Jika berhasil, bot akan mengirimkan pesan seperti ini
 > ![gambar](https://github.com/user-attachments/assets/eb25ca4b-084a-4748-ac8c-f419caae3473)
 
-## 9. Pergi ke `download-wuwa` setelah itu Download Paling bawah/ LATEST
-![gambar](https://github.com/user-attachments/assets/91845eed-81ef-491a-b5cd-07dbae6ae033)
+## 9. Pergi ke `download-sla` setelah itu Download Paling bawah/ LATEST
+![gambar](https://github.com/user-attachments/assets/ad35dc88-ac34-475e-b9a0-042b2a6f6e17)
 
-## 10. Extrak Semua filenya, lalu letakkan ke folder agar rapi/ letakkan dalam Folder Exclusion
-![gambar](https://github.com/user-attachments/assets/ba92abf3-229f-4f8d-9b45-d58adfe7ab18)
 ## Lalu Jalankan Injectornya
-
-## 11. Silahkan cari `Client-Win64-Shipping.exe` 
-## (Wuthering Waves\Wuthering Waves Game\Client\Binaries\Win64) pilih lalu Open
-
-![gambar](https://github.com/user-attachments/assets/05fbf5e6-bedd-4b05-ab81-3ccab3c88f22)
-
-## 12. Selanjutnya pilih DLL yang sudah di extrak tadi
-![gambar](https://github.com/user-attachments/assets/1712e596-a750-438f-a922-c82922dbb586)
-
-> [!IMPORTANT]
-> Jika kalian mengalami hal seperti ini, silahkan Buka Kembali injectornya sampai bisa
+> [!CAUTION]
+> Jangan lupa Run Always As Admin
 > 
-> ![gambar](https://github.com/user-attachments/assets/fafee0c9-b990-412c-89ea-3c2bc2f706f2)
+> ![gambar](https://github.com/user-attachments/assets/8987fe8f-cf85-4eb8-a699-b3c008dd8449)
+>
+> Atau
+>
+> ![gambar](https://github.com/user-attachments/assets/62f1bb38-8531-44eb-bbc0-4939220e357e)
 
-# Dan WuWa SLASH siap di gunakan !!!
-![gambar](https://github.com/user-attachments/assets/9f59fd41-ad60-431f-8de9-0f7bd09e79e0)
+## 10. Setelah muncul seperti ini
+## silahkan buka gamenya `Solo_Leveling_ARISE.exe` secara manual
+![gambar](https://github.com/user-attachments/assets/6ff6711b-48ea-4349-9394-d66beecec82d)
+
+
+![gambar](https://github.com/user-attachments/assets/588d4af4-a444-4a2e-bbd6-a6e8952b6b5b)
+
+## 11. Klik Connect
+![gambar](https://github.com/user-attachments/assets/84cef132-03dd-4dc7-ac55-510110f4a5b6)
+
+# Dan SLA SLASH siap di gunakan !!!
+![gambar](https://github.com/user-attachments/assets/bbb556c8-7e1c-4172-8539-43b9882395ec)
+
