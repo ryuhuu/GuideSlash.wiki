@@ -26,7 +26,14 @@ or you can click this link https://discord.com/channels/1265657372563607574/1265
 ## 4. Next Download HWID Check
 To check your Device's HWID and associate it to the Key
 
-![gambar](https://github.com/user-attachments/assets/2433eea8-1a94-4ab5-b7fe-39ce4a658ba6)
+go here
+
+![gambar](https://github.com/user-attachments/assets/fefcc2b7-412f-4990-8dd0-edca545fa6f0)
+
+and download this one
+
+![gambar](https://github.com/user-attachments/assets/c893a5c2-767d-4d02-9342-9400d345e659)
+
 
 ## 5. Open the file and your HWID will appear
 > [!NOTE]
