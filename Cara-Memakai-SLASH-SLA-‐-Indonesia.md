@@ -25,7 +25,9 @@ atau bisa klik link ini https://discord.com/channels/1265657372563607574/1265657
 
 ## 4. Selanjutnya Download HWID Check
 Untuk mengecek HWID Device anda dan mengaitkan ke Kunci tadi
-ke sini
+
+
+Silahkan Pergi ke
 
 ![gambar](https://github.com/user-attachments/assets/7a7095bd-02f9-4bb4-91ee-27851e03fc0a)
 
@@ -36,8 +38,6 @@ lalu download ini, jangan sampai salah
 ## 5. Buka File Tersebut lalu akan muncul HWID anda
 > [!NOTE]
 > Silahkan COPY HWID anda
-
-Silahkan Pergi ke
 
 ![gambar](https://github.com/user-attachments/assets/fcbbbc67-c8cd-4426-b15d-d0de16d3c027)
 
