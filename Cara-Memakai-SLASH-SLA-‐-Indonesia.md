@@ -37,6 +37,8 @@ lalu download ini, jangan sampai salah
 > [!NOTE]
 > Silahkan COPY HWID anda
 
+Silahkan Pergi ke
+
 ![gambar](https://github.com/user-attachments/assets/fcbbbc67-c8cd-4426-b15d-d0de16d3c027)
 
 ## 6. Lalu Kembali ke `claim-key` dan klik Register HWID
