@@ -5,5 +5,9 @@
 ## 1. [Cara Pakai Slash SLA ](https://github.com/ryuhuu/GuideSlash/wiki/Cara-Memakai-SLASH-SLA-%E2%80%90-Indonesia)< Indonesia
 > 
 ## 2. [How to Use Slash SLA ](https://github.com/ryuhuu/GuideSlash/wiki/How-To-Use-SLASH-SLA-%E2%80%90-English)< English
-> 
+>
++ just click the link above, the way to use it is all the same, just different languages
++ klik saja link yang ada di atas, cara memakainya sama semua hanya berbeda bahasa
+
+Another Guide
 - ## [Cara Tambah masa aktif/ How to Extend Key SLA](https://github.com/ryuhuu/GuideSlash/wiki/Extend-Key)
